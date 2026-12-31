@@ -64,6 +64,7 @@ text-decoration:none;font-family:var(--sans);font-size:14.5px;margin-top:18px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;padding:30px 0 60px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .18s,box-shadow .18s}
 .card:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(71,92,76,.12)}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover}
 .card .pad{padding:20px 22px 24px}.card h2{font-size:23px;line-height:1.32;margin:.35em 0;font-weight:600}
 .card a{text-decoration:none;color:inherit}.card p{color:var(--muted);font-size:16.5px;line-height:1.6}
 .meta{font-family:var(--sans);font-size:13px;color:var(--muted);letter-spacing:.02em}
@@ -82,7 +83,7 @@ article blockquote{margin:2em 0;padding:4px 0 4px 26px;border-left:2px solid var
 .pullquote:before,.pullquote:after{content:"";display:block;width:44px;height:1px;background:var(--gold);margin:18px auto}
 article hr{border:0;text-align:center;margin:2.4em 0}
 article hr:after{content:"◆ ◆ ◆";color:var(--gold-l);font-size:10px;letter-spacing:1.2em}
-figure{margin:34px 0}figure img{border-radius:14px}
+figure{margin:34px 0}figure img{border-radius:14px;width:100%;aspect-ratio:16/9;object-fit:cover}
 figcaption{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
 .crumbs{font-family:var(--sans);font-size:13px;color:var(--muted)}.crumbs a{text-decoration:none}
 .byline{display:flex;gap:12px;align-items:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin:26px 0 8px}
