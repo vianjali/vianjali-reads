@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://reads.vianjali.in/sitemap.xml
+Sitemap: https://reads.vianjali.in/news-sitemap.xml
