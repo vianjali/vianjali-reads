@@ -26,7 +26,7 @@ jobs:
           ls -la "$SRC"
           test -f "$SRC/posts/makar-sankranti-2027-date-14-or-15-january.html"
           rm -rf "$SRC/.github" "$SRC/CNAME" "$SRC/.git"
-          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github ! -name CNAME -exec rm -rf {} +
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name .github ! -name CNAME ! -name 'google*.html' -exec rm -rf {} +
           cp -a "$SRC"/. .
           rm -f *.zip
           test -f CNAME
